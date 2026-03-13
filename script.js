@@ -8,6 +8,7 @@ Chỉ cần chúng ta luôn nghĩ về nhau, hướng về nhau thì hai con tim
 Cảm ơn anh vì đã luôn âm thầm ở bên, động viên em mỗi khi em vấp ngã. Quan tâm lo lắng cho em và hơn hết, cảm ơn vì đã đến bên cùng em chia sẻ những vui buồn trong cuộc sống bon chen này.
 Mong rằng chúng ta xa nhau nhưng trái tim vẫn luôn hướng về nhau, và sự dịu dàng ấy của anh sẽ mãi dành cho em mà thôi..!
 Yêu và nhớ anh rất nhiều...
+Vinh ♥️Hà
 `;
 
 const typingEl = document.getElementById("typing");
